@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-01",
-  "total": 122,
-  "actives": 110,
-  "nouveaux_du_jour": 0,
+  "total": 123,
+  "actives": 111,
+  "nouveaux_du_jour": 1,
   "erreurs": {}
  },
  "annonces": {
@@ -4278,6 +4278,38 @@
     ],
     "scr": null,
     "score": 10
+   }
+  },
+  "arthur-loyd-2219776-0V": {
+   "id": "arthur-loyd-2219776-0V",
+   "source": "arthur-loyd",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-8-75008/bureaux-224-vendre-224-paris-75008-ref-2219776-0V",
+   "titre": "Bureaux à vendre à PARIS 75008",
+   "type": "bureaux",
+   "commune": "Paris 8e",
+   "code_postal": "75008",
+   "adresse": "",
+   "surface": 540.0,
+   "prix": 7700000.0,
+   "description": "Découvrez une opportunité exceptionnelle avec Wellstone : bureaux à vendre dans le prestigieux 8ème arrondissement de Paris. Ces locaux peuvent accueillir jusqu'à 120 personnes.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "actif": true,
+   "eval": {
+    "insee": "75108",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 8e Arrondissement",
+    "prix_m2": 14259,
+    "usage": "bureaux / commercial (à vérifier)",
+    "dvf_med": 13645,
+    "dvf_n": 195,
+    "ecart_dvf": 0.045,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 58
    }
   }
  }
