@@ -2,11 +2,9 @@
  "meta": {
   "maj": "2026-12-03",
   "total": 124,
-  "actives": 104,
+  "actives": 103,
   "nouveaux_du_jour": 1,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -4332,7 +4330,7 @@
    "historique_prix": [],
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75101",
     "secteur": "Paris (autre)",
