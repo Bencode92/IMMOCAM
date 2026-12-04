@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-04",
-  "total": 125,
-  "actives": 103,
-  "nouveaux_du_jour": 1,
+  "total": 126,
+  "actives": 104,
+  "nouveaux_du_jour": 2,
   "erreurs": {}
  },
  "annonces": {
@@ -4360,6 +4360,7 @@
    "description": "Découvrez notre offre de bureau à vendre de 858m² à Neuilly-sur-Seine 92200 – Ile-de-France - Hauts-de-Seine sur bnppre.fr, spécialiste en immobilier d’entreprise.",
    "dpe": "",
    "extra": {},
+   "historique_prix": [],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "actif": true,
@@ -4376,6 +4377,42 @@
     "alertes": [],
     "scr": null,
     "score": 65
+   }
+  },
+  "arthur-loyd-1230518-0V": {
+   "id": "arthur-loyd-1230518-0V",
+   "source": "arthur-loyd",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-17-75017/bureaux-224-vendre-224-paris-17e-batignolles-immeuble-ind-233-pendant-de-590-m-178-avec-terrasse-et-cour-ref-1230518-0V",
+   "titre": "Bureaux à vendre à Paris 17e - Batignolles : immeuble indépendant de 590 m² avec terrasse et cour",
+   "type": "bureaux",
+   "commune": "Paris 17e",
+   "code_postal": "75017",
+   "adresse": "",
+   "surface": 590.0,
+   "prix": 8000000.0,
+   "description": "Bureaux à vendre à Paris 17e, dans le quartier des Batignolles : un ensemble immobilier indépendant de 590 m², divisible à partir de 259 m², entièrement restructuré et disponible immédiatement.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "actif": true,
+   "eval": {
+    "insee": "75117",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 17e Arrondissement",
+    "prix_m2": 13559,
+    "usage": "bureaux / commercial (à vérifier)",
+    "dvf_med": 8889,
+    "dvf_n": 125,
+    "ecart_dvf": 0.525,
+    "atouts": [
+     "Cour",
+     "Terrasse",
+     "Indépendant"
+    ],
+    "alertes": [],
+    "scr": null,
+    "score": 63
    }
   }
  }
