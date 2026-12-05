@@ -1,10 +1,12 @@
 {
  "meta": {
-  "maj": "2026-12-04",
-  "total": 126,
-  "actives": 104,
-  "nouveaux_du_jour": 2,
-  "erreurs": {}
+  "maj": "2026-12-05",
+  "total": 127,
+  "actives": 105,
+  "nouveaux_du_jour": 1,
+  "erreurs": {
+   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
+  }
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -298,7 +300,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -340,7 +342,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -373,7 +375,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -406,7 +408,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -441,7 +443,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -507,7 +509,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -542,7 +544,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -577,7 +579,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -612,7 +614,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -647,7 +649,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75104",
@@ -680,7 +682,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -716,7 +718,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -749,7 +751,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -782,7 +784,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -815,7 +817,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -848,7 +850,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -881,7 +883,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -916,7 +918,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -951,7 +953,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -989,7 +991,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1027,7 +1029,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1062,7 +1064,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -1100,7 +1102,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1135,7 +1137,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -1168,7 +1170,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1201,7 +1203,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -1234,7 +1236,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75104",
@@ -1272,7 +1274,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1307,7 +1309,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1340,7 +1342,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -1412,7 +1414,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -1452,7 +1454,7 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -1489,7 +1491,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -1526,7 +1528,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -1561,7 +1563,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1596,7 +1598,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1631,7 +1633,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -1666,7 +1668,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -1701,7 +1703,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75107",
@@ -1773,7 +1775,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1810,7 +1812,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1845,7 +1847,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1880,7 +1882,7 @@
    },
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -1955,7 +1957,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75105",
@@ -2021,7 +2023,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -2054,7 +2056,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2087,7 +2089,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2120,7 +2122,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2153,7 +2155,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -2186,7 +2188,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -2219,7 +2221,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -2252,7 +2254,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -2285,7 +2287,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -2318,7 +2320,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -2351,7 +2353,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -2384,7 +2386,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -2417,7 +2419,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -2450,7 +2452,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2483,7 +2485,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -2516,7 +2518,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -2549,7 +2551,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75114",
@@ -2582,7 +2584,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2648,7 +2650,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -2747,7 +2749,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -2780,7 +2782,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75112",
@@ -2813,7 +2815,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -2846,7 +2848,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -2879,7 +2881,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -2912,7 +2914,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75102",
@@ -2945,7 +2947,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -2978,7 +2980,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75102",
@@ -3011,7 +3013,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75107",
@@ -3048,7 +3050,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -3081,7 +3083,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -3114,7 +3116,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75101",
@@ -3147,7 +3149,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75114",
@@ -3182,7 +3184,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -3215,7 +3217,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -3252,7 +3254,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -3285,7 +3287,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -3318,7 +3320,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -3358,7 +3360,7 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -3391,7 +3393,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -3424,7 +3426,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -3490,7 +3492,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -3523,7 +3525,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3556,7 +3558,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3589,7 +3591,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3622,7 +3624,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3655,7 +3657,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3688,7 +3690,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3721,7 +3723,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3754,7 +3756,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3787,7 +3789,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -3822,7 +3824,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -3857,7 +3859,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75105",
@@ -3896,7 +3898,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75112",
@@ -3931,7 +3933,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75107",
@@ -3966,7 +3968,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -4002,7 +4004,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -4296,7 +4298,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -4362,7 +4364,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "92051",
@@ -4393,8 +4395,9 @@
    "description": "Bureaux à vendre à Paris 17e, dans le quartier des Batignolles : un ensemble immobilier indépendant de 590 m², divisible à partir de 259 m², entièrement restructuré et disponible immédiatement.",
    "dpe": "",
    "extra": {},
+   "historique_prix": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -4413,6 +4416,42 @@
     "alertes": [],
     "scr": null,
     "score": 63
+   }
+  },
+  "engel-voelkers-W-04CQJL": {
+   "id": "engel-voelkers-W-04CQJL",
+   "source": "engel-voelkers",
+   "url": "https://www.engelvoelkers.com/fr/fr/exposes/f01114a2-3338-506c-99f8-bafdb482ca40",
+   "titre": "Avenue Foch - Appartement d’exception de 953 m² Carrez, entrée privative",
+   "type": "maison",
+   "commune": "Paris 16e Arrondissement",
+   "code_postal": "75016",
+   "adresse": "",
+   "surface": 953.1,
+   "prix": 17500000.0,
+   "description": "Engel & Völkers a le plaisir de vous présenter ce magnifique appartement de grande réception de 953,10 m² Carrez, offrant un cadre exceptionnel pour créer une grande résidence parisienne. Son entrée privative depuis la rue et son escalier intérieur entièrement privatif composent une arrivée à part, à la mesure des volumes qui se découvrent à l’intérieur.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "actif": true,
+   "eval": {
+    "insee": "75116",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 16e Arrondissement",
+    "prix_m2": 18361,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 17867,
+    "dvf_n": 93,
+    "ecart_dvf": 0.028,
+    "atouts": [
+     "Réception"
+    ],
+    "alertes": [
+     "Appartement : copropriété, activités autorisées ?"
+    ],
+    "scr": null,
+    "score": 29
    }
   }
  }
