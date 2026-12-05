@@ -4,9 +4,7 @@
   "total": 127,
   "actives": 105,
   "nouveaux_du_jour": 1,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -1378,7 +1376,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -4432,6 +4430,7 @@
    "description": "Engel & Völkers a le plaisir de vous présenter ce magnifique appartement de grande réception de 953,10 m² Carrez, offrant un cadre exceptionnel pour créer une grande résidence parisienne. Son entrée privative depuis la rue et son escalier intérieur entièrement privatif composent une arrivée à part, à la mesure des volumes qui se découvrent à l’intérieur.",
    "dpe": "",
    "extra": {},
+   "historique_prix": [],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
    "actif": true,
