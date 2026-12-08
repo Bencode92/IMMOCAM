@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-08",
-  "total": 127,
-  "actives": 104,
-  "nouveaux_du_jour": 0,
+  "total": 128,
+  "actives": 105,
+  "nouveaux_du_jour": 1,
   "erreurs": {}
  },
  "annonces": {
@@ -3932,7 +3932,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-08",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75107",
     "secteur": "Paris ouest",
@@ -4382,8 +4382,8 @@
   "arthur-loyd-1230518-0V": {
    "id": "arthur-loyd-1230518-0V",
    "source": "arthur-loyd",
-   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-17-75017/bureaux-224-vendre-224-paris-17e-batignolles-immeuble-ind-233-pendant-de-590-m-178-avec-terrasse-et-cour-ref-1230518-0V",
-   "titre": "Bureaux à vendre à Paris 17e - Batignolles : immeuble indépendant de 590 m² avec terrasse et cour",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-17-75017/bureaux-224-vendre-paris-17e-8211-batignolles-immeuble-ind-233-pendant-avec-terrasse-et-cour-ref-1230518-0V",
+   "titre": "Bureaux à vendre Paris 17e – Batignolles : immeuble indépendant avec terrasse et cour",
    "type": "bureaux",
    "commune": "Paris 17e",
    "code_postal": "75017",
@@ -4395,8 +4395,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
-   "actif": false,
+   "last_seen": "2026-12-08",
+   "actif": true,
    "eval": {
     "insee": "75117",
     "secteur": "Paris ouest",
@@ -4451,6 +4451,38 @@
     ],
     "scr": null,
     "score": 29
+   }
+  },
+  "engel-voelkers-W-04C3J8": {
+   "id": "engel-voelkers-W-04C3J8",
+   "source": "engel-voelkers",
+   "url": "https://www.engelvoelkers.com/fr/fr/exposes/57c143d1-7022-58ac-a27a-7d89322e6d4a",
+   "titre": "Paris 17ème – Hôtel particulier Commercial Climatisé",
+   "type": "hotel particulier",
+   "commune": "Paris 17e Arrondissement",
+   "code_postal": "75017",
+   "adresse": "",
+   "surface": 545.68,
+   "prix": 6560000.0,
+   "description": "Au cœur du quartier recherché de Pereire, à proximité immédiate de la rue de Courcelles, Engel & Völkers vous présente cet hôtel particulier climatisé, offrant un potentiel rare dans l’ouest parisien. Développé sur cinq niveaux, ce bien séduit par son architecture de caractère, ses volumes généreux et la modularité de ses espaces.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "actif": true,
+   "eval": {
+    "insee": "75117",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 17e Arrondissement",
+    "prix_m2": 12022,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 15977,
+    "dvf_n": 10,
+    "ecart_dvf": -0.248,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 43
    }
   }
  }
