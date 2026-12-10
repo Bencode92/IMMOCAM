@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-10",
-  "total": 129,
-  "actives": 106,
-  "nouveaux_du_jour": 1,
+  "total": 132,
+  "actives": 115,
+  "nouveaux_du_jour": 4,
   "erreurs": {}
  },
  "annonces": {
@@ -4035,8 +4035,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -4072,8 +4072,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75106",
     "secteur": "Paris (autre)",
@@ -4110,8 +4110,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75107",
     "secteur": "Paris ouest",
@@ -4146,8 +4146,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75107",
     "secteur": "Paris ouest",
@@ -4184,8 +4184,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75106",
     "secteur": "Paris (autre)",
@@ -4223,8 +4223,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -4258,8 +4258,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "actif": false,
+   "last_seen": "2026-12-10",
+   "actif": true,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -4502,7 +4502,7 @@
    "extra": {},
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75114",
     "secteur": "Paris (autre)",
@@ -4516,6 +4516,115 @@
     "alertes": [],
     "scr": null,
     "score": 65
+   }
+  },
+  "licitor-110924": {
+   "id": "licitor-110924",
+   "source": "licitor",
+   "url": "https://www.licitor.com/annonce/11/09/24/vente-aux-encheres/actions-de-la-sas-caviar-volga/paris-8eme/paris/110924.html",
+   "titre": "Enchère – actions de la sas caviar volga Paris 8ème",
+   "type": "enchere actions de la sas caviar volga",
+   "commune": "Paris 8ème",
+   "code_postal": "75008",
+   "adresse": "",
+   "surface": 0,
+   "prix": 360000.0,
+   "description": "75 | Paris 8ème | Actions de la SAS Caviar Volga | Vente d'actions dont le nombre est incertain et dont la propriété est pour partie [...] | Mise à prix : | 360 000 €",
+   "dpe": "",
+   "extra": {
+    "audience": "",
+    "mise_a_prix": true
+   },
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "actif": true,
+   "eval": {
+    "insee": "75108",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 8e Arrondissement",
+    "prix_m2": null,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 20614,
+    "dvf_n": 3,
+    "ecart_dvf": null,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 13
+   }
+  },
+  "feau-85858254": {
+   "id": "feau-85858254",
+   "source": "feau",
+   "url": "https://danielfeau.com/fr/annonce-immobiliere/85858254",
+   "titre": "Achat maison, Paris 7ème (75007), 20 pièces, 608 m²",
+   "type": "maison",
+   "commune": "Paris 7e",
+   "code_postal": "75007",
+   "adresse": "",
+   "surface": 608.0,
+   "prix": 12600000.0,
+   "description": " Vente des parts de société : A proximité des Invalides un hôtel particulier à usage de bureau en pleine propriété.Le bâtiment s'élève sur un niveau de sous-sol, un rez-de-chaussée, trois étages  et développe une superficie utile brute d'environ 610 m².Belle...",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "actif": true,
+   "eval": {
+    "insee": "75107",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 7e Arrondissement",
+    "prix_m2": 20724,
+    "usage": "bureaux / commercial (à vérifier)",
+    "dvf_med": 13821,
+    "dvf_n": 46,
+    "ecart_dvf": 0.499,
+    "atouts": [
+     "Sous-sol"
+    ],
+    "alertes": [],
+    "scr": null,
+    "score": 61
+   }
+  },
+  "vaneau-35369": {
+   "id": "vaneau-35369",
+   "source": "vaneau",
+   "url": "https://www.vaneau.fr/fr/bien-immobilier-paris-16eme-paris-xvie-jbs-quatre-chambres-35369",
+   "titre": "Paris 16ème - Appartement",
+   "type": "maison",
+   "commune": "Paris 16e",
+   "code_postal": "75016",
+   "adresse": "",
+   "surface": 0.0,
+   "prix": 1495000.0,
+   "description": "PARIS 16 – JASMIN | 148 m² – 4 chambres Au sein d'un immeuble Art Nouveau de standing, bel appartement familial de 148 m² Carrez situé au premier étage par ascenseur. Le bien a conservé ses éléments d'origine : parquets, cheminées et trumeaux. Trois chambres donnent sur une cour-jardin calme exposée Sud-Est. Il se compose d'une galerie d'entrée, d'une double réception de 43 m², de quatre chambres dont une suite parentale avec salle de douche et WC, d'une cuisine, d'une salle de bains et WC séparés. Cave en complément.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "actif": true,
+   "eval": {
+    "insee": "75116",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 16e Arrondissement",
+    "prix_m2": null,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 17867,
+    "dvf_n": 93,
+    "ecart_dvf": null,
+    "atouts": [
+     "Jardin",
+     "Cour",
+     "Réception",
+     "Sous-sol",
+     "Ascenseur"
+    ],
+    "alertes": [
+     "Appartement : copropriété, activités autorisées ?"
+    ],
+    "scr": null,
+    "score": 23
    }
   }
  }
