@@ -1,12 +1,10 @@
 {
  "meta": {
   "maj": "2026-12-11",
-  "total": 132,
-  "actives": 114,
-  "nouveaux_du_jour": 0,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
-  }
+  "total": 133,
+  "actives": 117,
+  "nouveaux_du_jour": 1,
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -1378,7 +1376,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -2617,8 +2615,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-27",
-   "actif": false,
+   "last_seen": "2026-12-11",
+   "actif": true,
    "eval": {
     "insee": "75112",
     "secteur": "Paris (autre)",
@@ -2683,8 +2681,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-03",
-   "actif": false,
+   "last_seen": "2026-12-11",
+   "actif": true,
    "eval": {
     "insee": "75112",
     "secteur": "Paris (autre)",
@@ -4037,7 +4035,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -4074,7 +4072,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -4112,7 +4110,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75107",
@@ -4148,7 +4146,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75107",
@@ -4186,7 +4184,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -4225,7 +4223,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -4260,7 +4258,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -4605,8 +4603,9 @@
    "description": "PARIS 16 – JASMIN | 148 m² – 4 chambres Au sein d'un immeuble Art Nouveau de standing, bel appartement familial de 148 m² Carrez situé au premier étage par ascenseur. Le bien a conservé ses éléments d'origine : parquets, cheminées et trumeaux. Trois chambres donnent sur une cour-jardin calme exposée Sud-Est. Il se compose d'une galerie d'entrée, d'une double réception de 43 m², de quatre chambres dont une suite parentale avec salle de douche et WC, d'une cuisine, d'une salle de bains et WC séparés. Cave en complément.",
    "dpe": "",
    "extra": {},
+   "historique_prix": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -4629,6 +4628,40 @@
     ],
     "scr": null,
     "score": 23
+   }
+  },
+  "christies-e420b52d005266c2d530557d832570bb": {
+   "id": "christies-e420b52d005266c2d530557d832570bb",
+   "source": "christies",
+   "url": "https://www.christiesrealestate.com/homes/france/paris/paris-7th-district-a-private-mansion-fitted-as-office-space/2885858254/",
+   "titre": "Paris 7th District – A private mansion fitted as office space",
+   "type": "maison",
+   "commune": "Paris 7e",
+   "code_postal": "75007",
+   "adresse": "",
+   "surface": 608.0,
+   "prix": 12600000.0,
+   "description": "View this luxury Villa/Townhouse in Paris listed for  12.600.000,00 €. Browse 11 photos and property details.",
+   "dpe": "",
+   "extra": {
+    "agence": "Daniel Féau Conseil Immobilier Christie's International Real Estate"
+   },
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "actif": true,
+   "eval": {
+    "insee": "75107",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 7e Arrondissement",
+    "prix_m2": 20724,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 30154,
+    "dvf_n": 12,
+    "ecart_dvf": -0.313,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 50
    }
   }
  }
