@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-12",
-  "total": 133,
-  "actives": 117,
-  "nouveaux_du_jour": 0,
+  "total": 134,
+  "actives": 116,
+  "nouveaux_du_jour": 1,
   "erreurs": {}
  },
  "annonces": {
@@ -3359,7 +3359,7 @@
    ],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-12",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -4003,7 +4003,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-12",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75109",
     "secteur": "Paris (autre)",
@@ -4663,6 +4663,38 @@
     "alertes": [],
     "scr": null,
     "score": 50
+   }
+  },
+  "bnppre-2647411": {
+   "id": "bnppre-2647411",
+   "source": "bnppre",
+   "url": "https://www.bnppre.fr/a-vendre/bureau/paris-75/paris-12-75012/vente-bureau-537-m2-non-divisible-OVBUR2647411.html",
+   "titre": "Vente Bureau 537 m² Paris 75012",
+   "type": "bureaux",
+   "commune": "Paris 12e",
+   "code_postal": "75012",
+   "adresse": "",
+   "surface": 537.0,
+   "prix": 0.0,
+   "description": "Découvrez notre offre de bureau à vendre de 537m² à Paris en Île-de-France sur bnppre.fr, spécialiste en immobilier d’entreprise.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "actif": true,
+   "eval": {
+    "insee": "75112",
+    "secteur": "Paris (autre)",
+    "commune_ref": "Paris 12e Arrondissement",
+    "prix_m2": null,
+    "usage": "bureaux / commercial (à vérifier)",
+    "dvf_med": 6713,
+    "dvf_n": 55,
+    "ecart_dvf": null,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 58
    }
   }
  }
