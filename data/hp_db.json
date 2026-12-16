@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-16",
-  "total": 135,
-  "actives": 117,
-  "nouveaux_du_jour": 1,
+  "total": 136,
+  "actives": 119,
+  "nouveaux_du_jour": 2,
   "erreurs": {}
  },
  "annonces": {
@@ -468,27 +468,32 @@
    "code_postal": "75007",
    "adresse": "",
    "surface": 718.0,
-   "prix": 18720000.0,
+   "prix": 12480000.0,
    "description": "PARIS 7 - HOTEL DES INVALIDES Bel ensemble immobilier de prestige de 718m² (652,53m² carrez) bénéficiant d'un espace spa avec piscine. Cet arrondissement au…",
    "dpe": "",
    "extra": {},
-   "historique_prix": [],
+   "historique_prix": [
+    {
+     "date": "2026-12-16",
+     "avant": 18720000.0
+    }
+   ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-19",
-   "actif": false,
+   "last_seen": "2026-12-16",
+   "actif": true,
    "eval": {
     "insee": "75107",
     "secteur": "Paris ouest",
     "commune_ref": "Paris 7e Arrondissement",
-    "prix_m2": 26072,
+    "prix_m2": 17382,
     "usage": "habitation : compensation à Paris",
     "dvf_med": 30154,
     "dvf_n": 12,
-    "ecart_dvf": -0.135,
+    "ecart_dvf": -0.424,
     "atouts": [],
     "alertes": [],
     "scr": null,
-    "score": 43
+    "score": 50
    }
   },
   "sothebys-pp2-3540": {
@@ -4729,6 +4734,38 @@
     "alertes": [],
     "scr": null,
     "score": 73
+   }
+  },
+  "bnppre-2648629": {
+   "id": "bnppre-2648629",
+   "source": "bnppre",
+   "url": "https://www.bnppre.fr/a-vendre/bureau/seine-saint-denis-93/neuilly-plaisance-93360/vente-bureau-960-m2-non-divisible-OVBUR2648629.html",
+   "titre": "Vente Bureau 960 m² Neuilly-Plaisance 93360",
+   "type": "bureaux",
+   "commune": "Neuilly-sur-Seine",
+   "code_postal": "",
+   "adresse": "",
+   "surface": 960.0,
+   "prix": 0.0,
+   "description": "Découvrez notre offre de bureau à vendre de 960m² à Neuilly-Plaisance 93360 – Ile-de-France - Seine-Saint-Denis sur bnppre.fr, spécialiste en immobilier d’entreprise.",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "actif": true,
+   "eval": {
+    "insee": "92051",
+    "secteur": "Neuilly",
+    "commune_ref": "Neuilly-sur-Seine",
+    "prix_m2": null,
+    "usage": "bureaux / commercial (à vérifier)",
+    "dvf_med": 8428,
+    "dvf_n": 31,
+    "ecart_dvf": null,
+    "atouts": [],
+    "alertes": [],
+    "scr": null,
+    "score": 65
    }
   }
  }
