@@ -2,12 +2,9 @@
  "meta": {
   "maj": "2026-12-18",
   "total": 138,
-  "actives": 107,
+  "actives": 98,
   "nouveaux_du_jour": 1,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H",
-   "cushman": "HTTPSConnectionPool(host='immobilier.cushmanwakefield.fr', port=443): Max retries exceeded with url: /achat-bureaux/bureaux-a-vendre-paris-75000?page=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPE"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -1384,7 +1381,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -1420,8 +1417,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
-   "actif": false,
+   "last_seen": "2026-12-18",
+   "actif": true,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1460,8 +1457,8 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
-   "actif": false,
+   "last_seen": "2026-12-18",
+   "actif": true,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1497,8 +1494,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
-   "actif": false,
+   "last_seen": "2026-12-18",
+   "actif": true,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -1964,7 +1961,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75105",
     "secteur": "Paris (autre)",
@@ -2030,7 +2027,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75106",
     "secteur": "Paris (autre)",
@@ -2063,7 +2060,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -2096,7 +2093,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -2129,7 +2126,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -2162,7 +2159,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75109",
     "secteur": "Paris (autre)",
@@ -2195,7 +2192,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -2228,7 +2225,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -2261,7 +2258,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -2294,7 +2291,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -2327,7 +2324,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -2360,7 +2357,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -2393,7 +2390,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -3366,7 +3363,7 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -3399,7 +3396,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -3432,7 +3429,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -3498,7 +3495,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -3531,7 +3528,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3564,7 +3561,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3597,7 +3594,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3630,7 +3627,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3663,7 +3660,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3696,7 +3693,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3729,7 +3726,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3762,7 +3759,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -4010,7 +4007,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -4440,8 +4437,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
-   "actif": false,
+   "last_seen": "2026-12-18",
+   "actif": true,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -4477,8 +4474,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17",
-   "actif": false,
+   "last_seen": "2026-12-18",
+   "actif": true,
    "eval": {
     "insee": "75117",
     "secteur": "Paris ouest",
@@ -4723,7 +4720,7 @@
    "historique_prix": [],
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-18",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75115",
     "secteur": "Paris ouest",
@@ -4822,6 +4819,7 @@
     "audience": "",
     "mise_a_prix": true
    },
+   "historique_prix": [],
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "actif": true,
