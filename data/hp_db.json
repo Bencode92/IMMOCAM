@@ -4,9 +4,7 @@
   "total": 138,
   "actives": 111,
   "nouveaux_du_jour": 0,
-  "erreurs": {
-   "espaces-atypiques": "HTTPSConnectionPool(host='www.espaces-atypiques.com', port=443): Read timed out. (read timeout=60)"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
