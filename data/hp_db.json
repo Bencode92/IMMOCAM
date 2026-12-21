@@ -4,7 +4,10 @@
   "total": 138,
   "actives": 111,
   "nouveaux_du_jour": 0,
-  "erreurs": {}
+  "erreurs": {
+   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H",
+   "cushman": "HTTPSConnectionPool(host='immobilier.cushmanwakefield.fr', port=443): Max retries exceeded with url: /achat-bureaux/bureaux-a-vendre-paris-75000?page=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPE"
+  }
  },
  "annonces": {
   "barnes-APM-86345121": {
