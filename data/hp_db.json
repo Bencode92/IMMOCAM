@@ -1,9 +1,9 @@
 {
  "meta": {
   "maj": "2026-12-22",
-  "total": 138,
-  "actives": 107,
-  "nouveaux_du_jour": 0,
+  "total": 139,
+  "actives": 108,
+  "nouveaux_du_jour": 1,
   "erreurs": {}
  },
  "annonces": {
@@ -3779,7 +3779,7 @@
   "arthur-loyd-1316184-0V": {
    "id": "arthur-loyd-1316184-0V",
    "source": "arthur-loyd",
-   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-16-75016/bureaux-224-vendre-224-paris-h-244-tel-particulier-r-233-nov-233-avec-terrasse-ref-1316184-0V",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-16-75016/bureaux-a-vendre-a-paris-hotel-particulier-renove-avec-terrasse-ref-1316184-0V",
    "titre": "Bureaux à vendre à Paris hôtel particulier rénové avec terrasse",
    "type": "bureaux (hôtel particulier)",
    "commune": "Paris 16e",
@@ -3888,7 +3888,7 @@
   "arthur-loyd-2186625-0V": {
    "id": "arthur-loyd-2186625-0V",
    "source": "arthur-loyd",
-   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-12-75012/bureaux-224-vendre-224-paris-75012-ref-2186625-0V",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-12-75012/bureaux-a-vendre-a-paris-75012-ref-2186625-0V",
    "titre": "Bureaux à vendre à PARIS 75012",
    "type": "bureaux",
    "commune": "Paris 12e",
@@ -4288,7 +4288,7 @@
   "arthur-loyd-2219776-0V": {
    "id": "arthur-loyd-2219776-0V",
    "source": "arthur-loyd",
-   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-8-75008/bureaux-224-vendre-224-paris-75008-ref-2219776-0V",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-8-75008/bureaux-a-vendre-a-paris-75008-ref-2219776-0V",
    "titre": "Bureaux à vendre à PARIS 75008",
    "type": "bureaux",
    "commune": "Paris 8e",
@@ -4387,7 +4387,7 @@
   "arthur-loyd-1230518-0V": {
    "id": "arthur-loyd-1230518-0V",
    "source": "arthur-loyd",
-   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-17-75017/bureaux-224-vendre-paris-17e-8211-batignolles-immeuble-ind-233-pendant-avec-terrasse-et-cour-ref-1230518-0V",
+   "url": "https://www.arthur-loyd.com/bureau-vente/ile-de-france/paris/paris-17-75017/bureaux-a-vendre-paris-17e-batignolles-immeuble-independant-avec-terrasse-et-cour-ref-1230518-0V",
    "titre": "Bureaux à vendre Paris 17e – Batignolles : immeuble indépendant avec terrasse et cour",
    "type": "bureaux",
    "commune": "Paris 17e",
@@ -4838,6 +4838,40 @@
     "alertes": [],
     "scr": null,
     "score": 17
+   }
+  },
+  "coldwell-2354": {
+   "id": "coldwell-2354",
+   "source": "coldwell",
+   "url": "https://www.coldwellbanker.fr/vente-immobilier/appartement/france/ile-de-france/paris/paris-75008/appartement-paris-708-m-17-pieces-2354",
+   "titre": "Appartement Paris 708 m²",
+   "type": "maison",
+   "commune": "Paris 8e",
+   "code_postal": "75008",
+   "adresse": "",
+   "surface": 10708.11,
+   "prix": 15900000.0,
+   "description": "À quelques pas du Parc Monceau, au sein d’un immeuble de grand standing aux parties communes remarquables, cette propriété de plus de 700 m², seule sur le pa...",
+   "dpe": "",
+   "extra": {},
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "actif": true,
+   "eval": {
+    "insee": "75108",
+    "secteur": "Paris ouest",
+    "commune_ref": "Paris 8e Arrondissement",
+    "prix_m2": 1485,
+    "usage": "habitation : compensation à Paris",
+    "dvf_med": 20614,
+    "dvf_n": 3,
+    "ecart_dvf": -0.928,
+    "atouts": [],
+    "alertes": [
+     "Appartement : copropriété, activités autorisées ?"
+    ],
+    "scr": null,
+    "score": 40
    }
   }
  }
