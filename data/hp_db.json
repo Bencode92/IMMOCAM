@@ -2,12 +2,9 @@
  "meta": {
   "maj": "2026-12-23",
   "total": 140,
-  "actives": 103,
+  "actives": 107,
   "nouveaux_du_jour": 1,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H",
-   "cushman": "HTTPSConnectionPool(host='immobilier.cushmanwakefield.fr', port=443): Max retries exceeded with url: /achat-bureaux/bureaux-a-vendre-paris-75000?page=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPE"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -483,7 +480,7 @@
    ],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-23",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75107",
     "secteur": "Paris ouest",
@@ -1384,7 +1381,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75106",
@@ -1420,8 +1417,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
-   "actif": false,
+   "last_seen": "2026-12-23",
+   "actif": true,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1460,8 +1457,8 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
-   "actif": false,
+   "last_seen": "2026-12-23",
+   "actif": true,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1497,8 +1494,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
-   "actif": false,
+   "last_seen": "2026-12-23",
+   "actif": true,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -3366,7 +3363,7 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75108",
@@ -3399,7 +3396,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75117",
@@ -3432,7 +3429,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75116",
@@ -3498,7 +3495,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75115",
@@ -3531,7 +3528,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3564,7 +3561,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3597,7 +3594,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3630,7 +3627,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3663,7 +3660,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3696,7 +3693,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3729,7 +3726,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -3762,7 +3759,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75100",
@@ -4010,7 +4007,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "actif": true,
    "eval": {
     "insee": "75109",
@@ -4440,8 +4437,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
-   "actif": false,
+   "last_seen": "2026-12-23",
+   "actif": true,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -4477,8 +4474,8 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22",
-   "actif": false,
+   "last_seen": "2026-12-23",
+   "actif": true,
    "eval": {
     "insee": "75117",
     "secteur": "Paris ouest",
@@ -4892,6 +4889,7 @@
    "description": "Paris 16eme, Passy/Trocadéro. Unique à la vente. Dans un environnement verdoyant et au calme absolu, exceptionnel triplex d'environ 600 m² à proximité...",
    "dpe": "",
    "extra": {},
+   "historique_prix": [],
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "actif": true,
