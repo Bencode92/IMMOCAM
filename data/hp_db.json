@@ -2,7 +2,7 @@
  "meta": {
   "maj": "2026-12-26",
   "total": 140,
-  "actives": 107,
+  "actives": 104,
   "nouveaux_du_jour": 0,
   "erreurs": {}
  },
@@ -1106,7 +1106,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-26",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -1141,7 +1141,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-26",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1207,7 +1207,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-26",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
