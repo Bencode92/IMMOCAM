@@ -2,9 +2,11 @@
  "meta": {
   "maj": "2026-12-27",
   "total": 140,
-  "actives": 102,
+  "actives": 95,
   "nouveaux_du_jour": 0,
-  "erreurs": {}
+  "erreurs": {
+   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
+  }
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -1418,7 +1420,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1458,7 +1460,7 @@
    ],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "92051",
     "secteur": "Neuilly",
@@ -1495,7 +1497,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75108",
     "secteur": "Paris ouest",
@@ -3793,7 +3795,7 @@
    "historique_prix": [],
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -4401,7 +4403,7 @@
    "historique_prix": [],
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75117",
     "secteur": "Paris ouest",
@@ -4438,7 +4440,7 @@
    "historique_prix": [],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75116",
     "secteur": "Paris ouest",
@@ -4475,7 +4477,7 @@
    "historique_prix": [],
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-27",
-   "actif": true,
+   "actif": false,
    "eval": {
     "insee": "75117",
     "secteur": "Paris ouest",
