@@ -4,9 +4,7 @@
   "total": 140,
   "actives": 105,
   "nouveaux_du_jour": 0,
-  "erreurs": {
-   "vaneau": "HTTPSConnectionPool(host='www.vaneau.fr', port=443): Max retries exceeded with url: /fr/vaneau-search/search?field_ad_type%5Beq%5D=buying&offset=0&limit=100&mode=list (Caused by ConnectTimeoutError(<H"
-  }
+  "erreurs": {}
  },
  "annonces": {
   "barnes-APM-86345121": {
@@ -1383,7 +1381,7 @@
    "extra": {},
    "historique_prix": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "actif": true,
    "eval": {
     "insee": "75106",
